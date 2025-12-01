@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Хөвсгөл нуур — Дэлгэрэнгүй</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .hero-img { width:100%; height:420px; object-fit:cover; border-radius:6px; }
+        .thumb { width:100%; height:120px; object-fit:cover; border-radius:4px; }
+    </style>
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-dark bg-primary">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">← Буцах</a>
+        <span class="navbar-text">Хөвсгөл нуур</span>
+    </div>
+</nav>
+
+<main class="container py-4">
+    <img src="huvsgul.jpg" alt="Хөвсгөл нуур" class="hero-img mb-4">
+
+    <section class="mb-4">
+        <h1>Хөвсгөл нуур</h1>
+        <p class="lead">
+            Хөвсгөл нуур нь Монголын хойд бүсэд орших, тунгалаг цэнгэг ус, ногоон ой хосолсон байгалийн өвөрмөц үзэсгэлэнт газар юм.
+            <strong>Энд та завиар аялж, загас барьж, нутгийн соёл, амьдралтай танилцах боломжтой.</strong>
+        </p>
+    </section>
+
+
+    <section class="mb-4">
+        <h4>Аяллын маршрут (жишээ)</h4>
+        <ol>
+            <li><strong>1-р өдөр:</strong> Улаанбаатараас хөдөлж Хөвсгөл рүү очин байрлах.</li>
+            <li><strong>2-р өдөр:</strong> Нуурын эрэг даган завиар аялал, загас барих, нутгийн малчин айлд зочлох.</li>
+            <li><strong>3-р өдөр:</strong> Ойролцоо явган аялал хийж буцна.</li>
+        </ol>
+    </section>
+
+
+    <section class="mb-4">
+        <h4>багц</h4>
+        <ul>
+            <li>Тээвэр (УБ ↔ Хөвсгөл)</li>
+            <li>2 шөнийн байр (гэр/байшин)</li>
+            <li>Өглөө, оройн хоол</li>
+            <li>Нутгийн хөтөч</li>
+        </ul>
+    </section>
+
+
+    <section class="mb-4">
+        <h4>Галерей</h4>
+        <div class="row g-2">
+            <div class="col-4">
+                <img src="huvgazar.jpg" class="thumb" alt="Хөвсгөл нуур"
+                data-bs-toggle="modal" data-bs-target="#imageModal" onclick="showImage(this.src)">
+            </div>
+        <div class="col-4">
+        <img src="huvgazar2.jpg" class="thumb" alt="Хөвсгөл нуур"
+        data-bs-toggle="modal" data-bs-target="#imageModal" onclick="showImage(this.src)">
+        </div>
+        <div class="col-4">
+            <img src="huvgazar3.jpg" class="thumb" alt="Хөвсгөл нуур"
+            data-bs-toggle="modal" data-bs-target="#imageModal" onclick="showImage(this.src)">
+        </div>
+        </div>
+    </section>
+
+    <section class="mb-5">
+        <h4>Үнэ ба захиалга</h4>
+        <p><strong>Жишээ үнэ:</strong> 1 хүний үнэ — 350,000₮ (тээвэр, байр, хоол, хөтөч орсон)</p>
+        <p>Захиалах: <a href="mailto:info@ubtravel.mn?subject=Хөвсгөл%20Аялал%20захиалга">info@ubtravel.mn</a> • Утас: +976 9940-4040</p>
+        <a href="index.html" class="btn btn-secondary">Буцах</a>
+    </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Modal цонх -->
+<div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-dark">
+            <div class="modal-body p-0">
+                <img id="modalImage" src="" class="w-100" style="object-fit:contain; max-height:90vh;">
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function showImage(src) {
+document.getElementById("modalImage").src = src;
+}
+</script>
+</body>
+</html>

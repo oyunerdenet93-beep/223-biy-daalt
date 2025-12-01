@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Говь — Дэлгэрэнгүй</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .hero-img { width:100%; height:420px; object-fit:cover; border-radius:6px; }
+        .thumb { width:100%; height:120px; object-fit:cover; border-radius:4px; }
+    </style>
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-dark bg-primary">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">← Буцах</a>
+        <span class="navbar-text">Монголын Говь</span>
+    </div>
+</nav>
+
+<main class="container py-4">
+    <img src="govi.jpg" alt="Говь" class="hero-img mb-4">
+
+<section class="mb-4">
+<h1>Монголын Говь</h1>
+<p class="lead">Элсэн манхан, хад чулуут, од тэнгэрийн өнгө үзэсгэлэн — Говь нь Монголын хамгийн өвөрмөц байгалийн бүс.</p>
+</section>
+
+<section class="mb-4">
+    <h4>Аяллын онцлогууд</h4>
+    <ul>
+        <li>Тэмээний аялал, элсэн манхан дээр зураг авах</li>
+        <li>Шөнө од харж гэрт хонох</li>
+        <li>Ховордсон ургамал, амьтдын ажиглал</li>
+    </ul>
+</section>
+
+<section class="mb-4">
+    <h4>Маршрут (жишээ)</h4>
+        <ol>
+        <li>УБ-аас хөдөлж говийн тосгон руу.</li>
+        <li>Тэмээний аялал, элсэн манхан дээр олон зураг авах.</li>
+        <li>Гэрт хонох, өглөөний нар мандахыг үзэх.</li>
+        </ol>
+</section>
+
+<section class="mb-4">
+    <h4>Галерей</h4>
+    <div class="row g-2">
+        <div class="col-4">
+        <img src="govigazar.jpg" class="thumb" alt="Говь"
+        data-bs-toggle="modal" data-bs-target="#imageModal" onclick="showImage(this.src)">
+        </div>
+        <div class="col-4">
+        <img src="govigazar2.jpg" class="thumb" alt="Говь"
+        data-bs-toggle="modal" data-bs-target="#imageModal" onclick="showImage(this.src)">
+        </div>
+        <div class="col-4">
+        <img src="govigazar3.jpg" class="thumb" alt="Говь"
+        data-bs-toggle="modal" data-bs-target="#imageModal" onclick="showImage(this.src)">
+        </div>
+    </div>
+</section>
+
+<section class="mb-5">
+    <h4>Үнэ ба захиалга</h4>
+    <p><strong>Жишээ үнэ:</strong> 1 хүний үнэ — 280,000₮</p>
+    <p>Захиалах: <a href="mailto:info@ubtravel.mn?subject=Говь%20Аялал%20захиалга">info@ubtravel.mn</a> • Утас: +976 9923-3445</p>
+    <a href="index.html" class="btn btn-secondary">Буцах</a>
+</section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Modal цонх -->
+<div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-dark">
+            <div class="modal-body p-0">
+                <img id="modalImage" src="" class="w-100" style="object-fit:contain; max-height:90vh;">
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function showImage(src) {
+document.getElementById("modalImage").src = src;
+}
+</script>
+</body>
+</html>
